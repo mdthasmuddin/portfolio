@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Thasmuddin - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Mohammad Thasmuddin</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="download-btn" onclick="downloadResume()">Download Resume</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image-container">
+                    <div class="profile-image">
+                        <img src="profile.jpg" alt="Mohammad Thasmuddin">
+                    </div>
+                </div>
+                <h1>Mohammad Thasmuddin</h1>
+                <p>Ambitious Computer Science Student | Full-Stack Developer | Problem Solver</p>
+                <p>Passionate about building scalable applications and solving real-world problems through technology</p>
+                <div class="hero-contact">
+                    <div class="contact-item">
+                        <strong>Email:</strong> 2200032436cseh@kluniversity.in
+                    </div>
+                    <div class="contact-item">
+                        <strong>Phone:</strong> +91 6301402235
+                    </div>
+                    <div class="contact-item">
+                        <strong>Location:</strong> Mangalagiri, AP, India
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Professional Summary</h3>
+                    <p>Ambitious Computer Science student with a strong foundation in Data Structures, Algorithms, and Full-Stack Development. Passionate about solving real-world problems and collaborating in dynamic environments. Skilled in multiple programming languages and web technologies, with a keen interest in building scalable applications.</p>
+                </div>
+                <div class="card">
+                    <h3>Core Strengths</h3>
+                    <ul>
+                        <li>Strong problem-solving and debugging skills</li>
+                        <li>Ability to analyze complex issues and implement efficient solutions</li>
+                        <li>Quick learner, adaptable to new challenges</li>
+                        <li>Committed to continuous growth and learning</li>
+                        <li>Excellent teamwork and communication skills</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 style="text-align: center; margin-top: 3rem; color: #1B2922; font-size: 2rem;">Skills</h3>
+            <div class="skills-grid" style="margin-top: 2rem;">
+                <div class="skill-category">
+                    <h4>Programming Languages</h4>
+                    <div>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Web Development</h4>
+                    <div>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Python Full Stack</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools & Technologies</h4>
+                    <div>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Languages</h4>
+                    <div>
+                        <span class="skill-tag">Urdu (Native)</span>
+                        <span class="skill-tag">Telugu (Advanced)</span>
+                        <span class="skill-tag">English (Intermediate)</span>
+                        <span class="skill-tag">Hindi (Intermediate)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>B.Tech in Computer Science and Engineering</h3>
+                        <p><strong>KL University</strong> | 2022-2026</p>
+                        <p>Vijayawada, AP, India</p>
+                        <p><strong>Current CGPA:</strong> 8.24</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Intermediate</h3>
+                        <p><strong>Sri Chaitanya College</strong> | 2020-2022</p>
+                        <p>Mangalagiri, AP, India</p>
+                        <p><strong>Percentage:</strong> 60.6%</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>10th Class</h3>
+                        <p><strong>Saint Alphonsa School</strong> | 2019-2020</p>
+                        <p>Chiluvuru, AP, India</p>
+                        <p><strong>CGPA:</strong> 9.56</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certification-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">☁️</div>
+                    <h3>AWS Certified Cloud Practitioner</h3>
+                    <p>CLF-C02</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🌐</div>
+                    <h3>Aviatrix ACE Associate</h3>
+                    <p>Cloud Networking Certification</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🤖</div>
+                    <h3>Salesforce Certified AI Associate</h3>
+                    <p>Artificial Intelligence Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="project-card">
+                <h3 class="project-title">Travel Tourism and Management</h3>
+                <p>Developed a full-stack Python-Django travel management system with RESTful APIs for bookings and user authentication. Designed a user-friendly interface for seamless booking and customer interaction.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Django</span>
+                    <span class="tech-tag">RESTful APIs</span>
+                    <span class="tech-tag">Authentication</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3 class="project-title">Fitness Tracker</h3>
+                <p>Designed a fitness tracking web application using the MERN stack (MongoDB, Express.js, React.js, Node.js). Implemented optimized database management in MongoDB to ensure seamless data handling. Learned concepts of React, Node.js, and Express.js.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">Express.js</span>
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">MERN Stack</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3 class="project-title">Sustainable Living Education</h3>
+                <p>Engineered an educational platform promoting sustainable living using Java full-stack technologies. Designed the frontend with React.js and structured backend operations with Spring Boot. Integrated MySQL for efficient data storage.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Java</span>
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Spring Boot</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">Full Stack</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item-detail">
+                        <span>📧</span>
+                        <div>
+                            <strong>Email</strong><br>
+                            <a href="mailto:2200032436cseh@kluniversity.in">2200032436cseh@kluniversity.in</a><br>
+                            <a href="mailto:2200032436@kluniversity.in">2200032436@kluniversity.in</a>
+                        </div>
+                    </div>
+                    <div class="contact-item-detail">
+                        <span>📱</span>
+                        <div>
+                            <strong>Phone</strong><br>
+                            +91 6301402235
+                        </div>
+                    </div>
+                    <div class="contact-item-detail">
+                        <span>📍</span>
+                        <div>
+                            <strong>Location</strong><br>
+                            Mangalagiri, AP, India
+                        </div>
+                    </div>
+                    <div class="contact-item-detail">
+                        <span>💻</span>
+                        <div>
+                            <strong>Social Profiles</strong><br>
+                            CodeChef | HackerRank | StopStalk
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send Message</h3>
+                    <form action="mailto:2200032436cseh@kluniversity.in" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Download resume function
+        function downloadResume() {
+            // Create a downloadable resume file
+            const resumeContent = `
+MOHAMMAD THASMUDDIN
+Email: 2200032436cseh@kluniversity.in | Phone: +91 6301402235
+Location: Mangalagiri, AP, India
+LinkedIn: thasmuddin-mohammad | GitHub: Thasmu7866
+
+PROFESSIONAL SUMMARY
+Ambitious Computer Science student with a strong foundation in Data Structures, Algorithms, and Full-Stack Development. Passionate about solving real-world problems and collaborating in dynamic environments.
+
+EDUCATION
+B.Tech in Computer Science and Engineering - KL University (2022-2026)
+Current CGPA: 8.24
+
+SKILLS
+Programming: C, Java, Python
+Web Development: HTML, CSS, JavaScript, React.js, Python Full Stack, SQL
+Tools: Git, GitHub, Data Structures, Algorithms
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner (CLF-C02)
+- Aviatrix ACE Associate
+- Salesforce Certified AI Associate
+
+PROJECTS
+1. Travel Tourism and Management - Python-Django system with RESTful APIs
+2. Fitness Tracker - MERN stack application with MongoDB integration
+3. Sustainable Living Education - Java full-stack with React.js and Spring Boot
+            `;
+            
+            const blob = new Blob([resumeContent], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Mohammad_Thasmuddin_Resume.txt';
+            document.body.appendChild(a);
+            a.click();
+            window.URL.revokeObjectURL(url);
+            document.body.removeChild(a);
+        }
+
+        // Add active state to navigation
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            const navLinks = document.querySelectorAll('.nav-links a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, .project-card, .cert-card, .timeline-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
